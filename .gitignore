@@ -1,15 +1,35 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android
 local.properties
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Python
+.venv/
+__pycache__/
+logs_flappy/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models
+models/
+models_headless/
+*.json
+# Uygulamanın yüklediği eğitilmiş ağırlıklar repoda kalmalı
+!src/main/assets/*.json
+
+# Logs
+*.log

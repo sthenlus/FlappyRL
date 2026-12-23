@@ -27,13 +27,13 @@ Bu komut:
 
 ## Özel Model Export
 
-Herhangi bir model adıyla export edebilirsin:
+Başka bir model adıyla da export edebilirsin:
 
 ```bash
-python export_weights.py flappy_dqn_model_custom
+python export_weights.py ozel_model
 ```
 
-Bu komut otomatik olarak dosya adını belirler.
+Bu komut `export_flappy_weights_ozel_model.json` dosyasını oluşturur. Model adında `flappy_dqn_model` geçmesin: o durumda `export_flappy_weights.json` dosyasının üzerine yazılır.
 
 ## Android'de Kullanım
 
